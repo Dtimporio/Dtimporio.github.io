@@ -5,24 +5,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Site pessoal - Guilherme Pereira Barbosa</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="gatito.png" type="image/png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="style.css?v=8">
 </head>
 
 <body>
 
     <header>
+        <a href="projetos.html" class="link-canto">Projetos &rarr;</a>
         <h1>Bem-vindos</h1>
         <figure>
-            <img src="gatito.png" alt="A imagem de um gatinho na guerra usando um capacete e com o olhar de mil jardas" width="200" height="200">
-            <figcaption><em>Literalmente o autor</em></figcaption>
+            <img id="gatito" src="gatito.png" alt="A imagem de um gatinho na guerra usando um capacete e com o olhar de mil jardas" width="200" height="200">
+            <figcaption><em id="legenda">Literalmente o autor</em></figcaption>
         </figure>
+        <div id="jogo">
+            <p>O JavaScript mais simples que eu consegui pensar. Sabe aqueles sites de ver quem consegue clicar mais em menos tempo? Tente clicar no gatito...</p>
+            <p id="placar">Cliques: 0 | Tempo: 10s</p>
+            <p id="recorde">Recorde: 0</p>
+        </div>
     </header>
 
     <nav>
         <ul>
             <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#agora">Agora</a></li>
             <li><a href="#gostos">Gostos</a></li>
             <li><a href="#jogos">Jogos</a></li>
+            <li><a href="#ferias">Férias</a></li>
             <li><a href="#sonhos">Sonhos</a></li>
             <li><a href="#contato">Contato</a></li>
         </ul>
@@ -31,54 +41,113 @@
     <main>
         <section>
             <h2>Introdução</h2>
-            <p>Saudações, me chamo <strong>Guilherme Pereira Barbosa</strong>, tenho 23 anos e sou calouro do curso de TSI da UTFPR de Toledo!</p>
+            <p>Saudações, me chamo <strong>Guilherme Pereira Barbosa</strong> (pode me chamar de <strong>Gui</strong>), tenho <span id="idade">23</span> anos e sou estudante de Tecnologia em Sistemas para Internet (TSI) na UTFPR de Toledo!</p>
         </section>
 
         <section id="sobre">
             <h2>Sobre o autor</h2>
             <p>Bom... não sou muito bom com apresentações (nunca fui), mas vamos lá! Sou um pequeno padawan muito apaixonado por computadores e programas! Parte por gostar da ideia de trabalhar em casa e parte por gostar da ideia de ganhar muito dinheiro (não me corrija).</p>
-            
+
             <p>Nem sempre foi assim, já desejei ser inúmeras coisas, até mesmo psicólogo, mas fui impedido, ou melhor dizendo, me orientaram a não seguir esta carreira pois me disseram que era capaz que eu matasse alguém. Por fim, acabei optando por cursar, em minha primeira faculdade, Ciências Contábeis, bom... se estou aqui em outro curso então você deve imaginar o que isso virou.</p>
-            
-            <p>Após uma experiência tenebrosa com um homem que se compara ao bigodudo mais odiado da história, minha mente bloqueou totalmente a ideia de continuar nessa carreira deplorável. Acabei, então, tirando um ano sabático, que mais virou ganhos exponenciais de peso e o fim de um relacionamento com uma mulher muito bonita. Bom, nem tudo foi trevas, com tempo livre pude repensar minha trajetória e decidi que era hora de agarrar meus sonhos de infância/adolescência e prestar o vestibular para a UTFPR (da pior maneira possível, já que não estudei para o mesmo) e, com a graça de seja lá o que te faça levantar da cama todos os dias, ingressei no curso.</p>
-            
-            <p>E cá estou eu, me divertindo com algumas matérias, e arrancando meus cabelos com outras... não que sejam difíceis é só que... cara... eu acho que se inventaram o mouse, então não é necessário mais aprender a usar comandos para navegar em sistemas operacionais. Além de é claro, a maravilhosa matéria de Design. Claro, é essencial... mas eu não sou criativo e também tenho um tiquinho de preguiça. Mas faz parte né? Bom, se você gostou do texto, então retiro o que disse, eu sou bom com apresentações, caso contrário: VOCÊ FOI AVISADO!</p>
+
+            <p>Após uma experiência tenebrosa com um homem que se compara ao bigodudo mais odiado da história, minha mente bloqueou totalmente a ideia de continuar nessa carreira deplorável. Acabei, então, tirando um ano sabático, que mais virou ganhos exponenciais de peso. Bom, nem tudo foi trevas, com tempo livre pude repensar minha trajetória e decidi que era hora de agarrar meus sonhos de infância/adolescência e prestar o vestibular para a UTFPR (da pior maneira possível, já que não estudei para o mesmo) e, com a graça de seja lá o que te faça levantar da cama todos os dias, ingressei no curso.</p>
+
+            <p>E cá estou eu, sobrevivente do primeiro semestre! Me diverti com algumas matérias e arranquei meus cabelos com outras... não que sejam difíceis é só que... cara... eu acho que se inventaram o mouse, então não é necessário mais aprender a usar comandos para navegar em sistemas operacionais (mas passei, e é isso que importa). Além de é claro, a maravilhosa matéria de Design. Claro, é essencial... mas eu não sou criativo e também tenho um tiquinho de preguiça. Mas faz parte né? Bom, se você gostou do texto, então retiro o que disse, eu sou bom com apresentações, caso contrário: VOCÊ FOI AVISADO!</p>
+        </section>
+
+        <section id="agora">
+            <h2>Minha vida agora</h2>
+            <p>Minha vida agora se resume a dormir 10h por dia, acordar cansado, mal treinar e ficar olhando o Whatsapp.</p>
+            <p>Sério o que você esperava de um universitário de férias e coração partido?</p>
+            <p>Esse campo vai ser atualizado com o tempo.</p>
         </section>
 
         <section id="gostos">
             <h2>Gostos</h2>
-            <p>Se falar sobre mim mesmo é difícil... falar sobre o que eu gosto é extremamente fácil! Cara... por onde começar? Adoro League of Legends, já fui até mestre nisso. Amo o produtor Hideo Kojima e as obras dele (Metal Gear e Death Stranding). Ouço desde Kanye West até Futurefunk. E Deus... como eu amo mulheres. Não diria que eu sou um mulherengo mas não houve um ano da minha vida que eu não estivesse fascinado por uma garota... se bem que atualmente eu só gosto de uma em específico.</p>
-            
-            <p>Gosto muito de brincar com JavaScript já que é a única língua que me foi apresentada! Adoro criar pequenos desafios para mim mesmo, atualmente (enquanto escrevo este site) estou trabalhando na construção de um Dashboard para minha amiga; está feio, porco e mal feito, mas está lá, minha própria criação, meu Frankenstein! Gosto muito de água com gás e de fazer academia (principalmente se for para receber elogio de franjudinhas (infelizmente só homem me elogia)). Bom... você conseguiu ter uma ideia de que tipo de homem eu sou? Espero que sim... eu sou engraçado, prometo!</p>
+            <p>Se falar sobre mim mesmo é difícil... falar sobre o que eu gosto é extremamente fácil! Cara... por onde começar? Adoro League of Legends, já fui até mestre nisso. Amo o produtor Hideo Kojima e as obras dele (Metal Gear e Death Stranding). Ouço desde Kanye West até Futurefunk.</p>
+
+            <p>Gosto muito de brincar com JavaScript, já que foi a primeira linguagem que me foi apresentada! Adoro criar pequenos desafios para mim mesmo, como o Dashboard que fiz para uma amiga: feio, porco e mal feito, mas era minha própria criação, meu Frankenstein! Ultimamente também ando mexendo com Python e automação para os meus vídeos. Gosto muito de água com gás e de fazer academia (principalmente se for para receber elogio de franjudinhas (infelizmente só homem me elogia)). Bom... você conseguiu ter uma ideia de que tipo de homem eu sou? Espero que sim... eu sou engraçado, prometo!</p>
+
+            <h3>O que eu ando ouvindo</h3>
+            <iframe width="100%" height="400" src="https://www.youtube.com/embed/7ZVLHAjkFD8" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
         </section>
 
         <section id="jogos">
             <h2>O que eu ando jogando</h2>
-            <p>Como um bom futuro desenvolvedor (e possívelmente desempregado), meu tempo livre é focado em destruir minha paciência ou apreciar boas narrativas (cortesia do Hideo Kojima). Aqui estão os jogos que mais marcaram a minha trajetória de <em>gamer</em>:</p>
-            <ul class="lista-jogos">
-                <li><strong>League of Legends:</strong> Já cheguei ao Mestre (0 PDLs), então tenho local de fala para reclamar desse jogo.</li>
-                <li><strong>Metal Gear Rising: Revengeance:</strong> Eu amo dar parry perfeito e bater em samurai brasileiro.</li>
-                <li><strong>Stardew Valley:</strong> Meu refúgio pacífico para desestressar depois de uma partida ranqueada e flertar com mulher(geralmente eu jogo sozinho).</li>
-                <li><strong>Lies of P:</strong> Gosto de testar meus limites (e minha sanidade) apanhando em jogos <em>Soulslike</em>.</li>
-                <li><strong>Katana Zero:</strong> Manipulação do tempo, neon, e espadinhas com sangue. Simplesmente cinema (ABSOLUTE CINEMA).</li>
-            </ul>
+            <p>Como um bom futuro desenvolvedor (e possivelmente desempregado), meu tempo livre é focado em destruir minha paciência ou apreciar boas narrativas (cortesia do Hideo Kojima). Aqui estão os jogos que mais marcaram a minha trajetória de <em>gamer</em>:</p>
+            <table>
+                <tr>
+                    <th>Jogo</th>
+                    <th>Por quê</th>
+                </tr>
+                <tr>
+                    <td>League of Legends</td>
+                    <td>Já cheguei ao Mestre (0 PDLs), então tenho local de fala para reclamar desse jogo.</td>
+                </tr>
+                <tr>
+                    <td>Metal Gear Rising: Revengeance</td>
+                    <td>Eu amo dar parry perfeito e bater em samurai brasileiro.</td>
+                </tr>
+                <tr>
+                    <td>Stardew Valley</td>
+                    <td>Meu refúgio pacífico para desestressar depois de uma partida ranqueada e flertar com mulher (geralmente eu jogo sozinho).</td>
+                </tr>
+                <tr>
+                    <td>Lies of P</td>
+                    <td>Gosto de testar meus limites (e minha sanidade) apanhando em jogos <em>Soulslike</em>.</td>
+                </tr>
+                <tr>
+                    <td>Katana Zero</td>
+                    <td>Manipulação do tempo, neon, e espadinhas com sangue. Simplesmente cinema (ABSOLUTE CINEMA).</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="ferias">
+            <h2>Plano para as férias</h2>
+          <p>Primeiramente, planos? Eu não tenho plano algum... mal tenho plano de continuar no curso que eu estou fazendo. Minha atual tá uma bagunça, meu relacionamento tá no buraco e a bobona mal me responde.</p>
+            <p>Mas, okay! Você quer ler sobre planos e não sobre um pateta reclamando, vamos lá:</p>
+            <p>
+                1 - Não me matar.<br>
+              2 - Terminar a faculdade.<br>
+                3 - Quem sabe ficar gostosinho fazendo academia.
+            </p>
         </section>
 
         <section id="sonhos">
             <h2>Sonhos</h2>
-            <p>Posso ter sonhos clichês? O que você acha leitor? Um mero mortal como eu pode desejar a imortalidade e a juventude eterna ou você prefere ler coisas mais "pés no chão"? Okay, eu sei a resposta... vamos lá então! Quero muito me formar nos três anos mínimos do meu curso, ingressar em uma empresa multinacional e ganhar em "Doletas"! Simples, não é? Cara... eu só quero ter um emprego que me permita ter uma vida confortável e montar uma família decente com a minha ex (Deus... eu ainda gosto muito dela).</p>
+            <p>Posso ter sonhos clichês? O que você acha leitor? Um mero mortal como eu pode desejar a imortalidade e a juventude eterna ou você prefere ler coisas mais "pés no chão"? Okay, eu sei a resposta... vamos lá então! Quero muito me formar nos três anos mínimos do meu curso, ingressar em uma empresa multinacional e ganhar em "Doletas"! Simples, não é? Cara... eu só quero ter um emprego que me permita ter uma vida confortável, ter meu próprio negócio um dia e, lá na frente, construir uma família decente.</p>
         </section>
 
         <section id="contato">
             <h2>Contato</h2>
-            <p>Ainda querendo conversar com um futuro desenvolvedor(NERD)? Entre em contato comigo pelo <a href="https://instagram.com/guionodera" target="_blank" rel="noopener noreferrer">Instagram</a>.</p>
+            <p>Ainda querendo conversar com um futuro desenvolvedor (NERD)? Entre em contato comigo pelo <a href="https://instagram.com/guionodera" target="_blank" rel="noopener noreferrer">Instagram</a> ou dê uma olhada no meu <a href="https://github.com/Dtimporio" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+
+            <h3>Deixe uma mensagem, irei ler (ou não) com carinho (ou ódio)</h3>
+            <form id="formulario">
+                <input type="text" id="nome" placeholder="Seu nome">
+                <textarea id="mensagem" placeholder="Sua mensagem"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <p id="resposta"></p>
         </section>
 
     </main>
 
+    <button id="botao-secreto"></button>
+    <span id="texto-secreto"></span>
+
     <footer>
         <p>&copy; 2026 - Guilherme Pereira Barbosa</p>
     </footer>
+
+    <button id="botao-tema"><span class="material-symbols-outlined">dark_mode</span></button>
+    <button id="botao-topo"><span class="material-symbols-outlined">arrow_upward</span></button>
+
+    <script src="tema.js?v=8"></script>
+    <script src="topo.js?v=8"></script>
+    <script src="script.js?v=8"></script>
+    <script src="jogo.js?v=8"></script>
 
 </body>
 
